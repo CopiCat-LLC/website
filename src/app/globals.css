@@ -2,20 +2,19 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/* 🌟 Default styling for the whole app */
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  @apply bg-darkBg text-white;
+  font-family: theme("fontFamily.modern"); /* Use modern font by default */
+}
+
+/* 🚀 Retro text style */
+.retro-text {
+  font-family: theme("fontFamily.retro");
+  @apply text-neonBlue text-lg;
+}
+
+/* ✨ Trendy button */
+.trendy-button {
+  @apply px-6 py-3 text-lg font-bold text-white bg-retroPink rounded-lg hover:bg-pink-500 transition-all;
 }
