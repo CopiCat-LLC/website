@@ -13,7 +13,7 @@ export default function Home() {
           <div className="flex items-center space-x-2">
             {/* OPTIONAL: Replace '/logo.png' with your own logo */}
             <Image
-              src="/logo.png"
+              src="/images/6.svg"
               alt="CopiCat Logo"
               width={40}
               height={40}
