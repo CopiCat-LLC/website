@@ -18,3 +18,17 @@ body {
 .trendy-button {
   @apply px-6 py-3 text-lg font-bold text-white bg-retroPink rounded-lg hover:bg-pink-500 transition-all;
 }
+
+/* src/app/globals.css (or your main global CSS file) */
+
+@keyframes rock {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(3deg); }
+  50% { transform: rotate(0deg); }
+  75% { transform: rotate(-3deg); }
+}
+
+/* A utility class that triggers the rock animation on hover */
+.rock-hover:hover {
+  animation: rock 0.5s ease-in-out;
+}

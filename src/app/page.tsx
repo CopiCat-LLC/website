@@ -63,7 +63,7 @@ export default function Home() {
                 alt="CopiCat Logo"
                 width={40}
                 height={40}
-                className="hidden sm:block"
+                className="hidden sm:block rock-hover"
               />
               {/* Use Audiowide for the navbar brand name */}
               <span className={`${audiowide.className} text-xl font-bold`}>
