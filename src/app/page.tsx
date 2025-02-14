@@ -1,119 +1,193 @@
-"use client"; // Only needed if you plan to use React hooks or client-side logic
+"use client";
 
 import Image from "next/image";
 import Link from "next/link";
+/** 1) Import all three fonts from next/font/google */
+import { Space_Mono, Audiowide, VT323, Staatliches, Orbitron } from "next/font/google";
+
+/** 2) Configure Space Mono (global), Audiowide (headings), VT323 (services cards) */
+const spaceMono = Space_Mono({
+  subsets: ["latin"],
+  weight: ["400", "700"],
+  display: "swap",
+});
+
+const audiowide = Audiowide({
+  subsets: ["latin"],
+  weight: "400", // Audiowide typically only has one weight
+  display: "swap",
+});
+
+const vt323 = VT323({
+  subsets: ["latin"],
+  weight: "400", // Single weight
+  display: "swap",
+});
+
+const staatliches = Staatliches({
+  subsets: ["latin"],
+  weight: "400", // Single weight
+  display: "swap",
+});
+
+const orbitron = Orbitron({
+  subsets: ["latin"],
+  weight: "400", // Single weight
+  display: "swap",
+});
 
 export default function Home() {
   return (
-    <main className="min-h-screen w-full bg-gradient-to-r from-gray-900 to-gray-800 text-white">
-      {/* NAVIGATION (OPTIONAL) */}
-      <header className="py-4 shadow-sm bg-gray-900">
-        <div className="container mx-auto flex items-center justify-between px-4">
-          {/* LOGO SECTION */}
-          <div className="flex items-center space-x-2">
-            {/* OPTIONAL: Replace '/logo.png' with your own logo */}
-            <Image
-              src="/images/6.svg"
-              alt="CopiCat Logo"
-              width={40}
-              height={40}
-              className="hidden sm:block"
-            />
-            <span className="text-xl font-bold">CopiCat</span>
+    <main
+      // 3) Apply Space Mono globally
+      className={`min-h-screen w-full bg-black text-white ${spaceMono.className}`}
+    >
+      {/* HEADER with thin black strip on top, then white nav bar */}
+      <header className="shadow-sm">
+        {/* Thin BLACK bar at the top (2px tall) */}
+        <div className="bg-black h-2" />
+
+        {/* White nav area with black text */}
+        <div className="bg-white text-black border-b border-neutral-200">
+          <div className="container mx-auto flex items-center justify-between px-4 py-0">
+            {/* LOGO SECTION */}
+            <div className="flex items-center space-x-2">
+              <Image
+                src="/images/6.svg"
+                alt="CopiCat Logo"
+                width={40}
+                height={40}
+                className="hidden sm:block"
+              />
+              {/* Use Audiowide for the navbar brand name */}
+              <span className={`${audiowide.className} text-xl font-bold`}>
+                CopiCat
+              </span>
+            </div>
+
+            {/* NAV LINKS */}
+            <nav className="space-x-6">
+              <Link href="/dashboard" className="hover:text-cyan-500 transition-colors">
+                Projects
+              </Link>
+              <Link href="/about" className="hover:text-cyan-500 transition-colors">
+                About
+              </Link>
+              <Link href="/contact" className="hover:text-cyan-500 transition-colors">
+                Contact
+              </Link>
+            </nav>
           </div>
-          {/* NAV LINKS */}
-          <nav className="space-x-6">
-            <Link href="/dashboard" className="hover:text-pink-500 transition-colors">
-              Dashboard
-            </Link>
-            <Link href="/about" className="hover:text-pink-500 transition-colors">
-              About
-            </Link>
-            <Link href="/contact" className="hover:text-pink-500 transition-colors">
-              Contact
-            </Link>
-          </nav>
         </div>
       </header>
 
       {/* HERO SECTION */}
       <section className="flex flex-col items-center justify-center text-center px-4 pt-20 pb-16">
-        {/* Hero Heading */}
-        <h1 className="text-5xl font-bold mb-4">
-          Blockchain &amp; AI Solutions
+        {/* Audiowide for main hero heading */}
+        <h1 className={`text-5xl font-bold mb-4 ${audiowide.className}`}>
+          CopiCat
+          <br />
+          <span className="text-2xl font-normal">
+            Blockchain &amp; AI Solutions
+          </span>
         </h1>
-        {/* Hero Subheading */}
         <p className="max-w-2xl text-lg text-gray-300 mb-8">
-          Revolutionize your business with CopiCat—cutting-edge blockchain, AI, and full-stack
-          product development backed by Fortune 50 experience.
+          Where Curiosity Meets Code.
         </p>
-        {/* CTA Button */}
         <Link
           href="/contact"
-          className="inline-block rounded bg-pink-600 py-3 px-8 text-lg font-semibold text-white hover:bg-pink-700 transition-colors"
+          className="bg-cyan-600 hover:bg-indigo-600 text-white px-4 py-2 rounded"
         >
           Get Started
         </Link>
       </section>
 
       {/* SERVICES SECTION */}
-      <section className="py-16 px-4 bg-gray-900">
+      <section className="py-16 px-4 bg-neutral-900">
         <div className="container mx-auto text-center">
-          <h2 className="text-3xl font-bold mb-4">Our Expertise</h2>
+          {/* Audiowide for "Our Expertise" heading */}
+          <h2 className={`text-3xl font-bold mb-4 ${audiowide.className}`}>
+            Our Expertise
+          </h2>
           <p className="text-gray-400 max-w-2xl mx-auto mb-10">
-            With a strong background in Fortune 50 companies, we deliver solutions that
-            push the boundaries of innovation.
+            Backed by experience at multiple Fortune 50 giants and driven 
+            by a distinctly creative edge, we craft bold, forward-thinking solutions 
+            that redefine the boundaries of innovation.
           </p>
-          <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
-            {/* CARD 1 */}
-            <div className="rounded bg-gray-800 p-6 text-left">
-              <h3 className="text-xl font-semibold mb-2">
+
+          {/* 4) Updated grid to lg:grid-cols-4 for four cards */}
+          <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            {/* CARD 1: Blockchain */}
+            <div className="rounded bg-black p-6 text-left border border-neutral-800">
+              <h3 className={`text-xl font-semibold mb-2 ${staatliches.className}`}>
                 Blockchain &amp; DApp Development
               </h3>
-              <p className="text-gray-300">
+              <p className={`text-gray-300 ${vt323.className}`}>
                 Build secure, decentralized applications on popular blockchains.
               </p>
             </div>
-            {/* CARD 2 */}
-            <div className="rounded bg-gray-800 p-6 text-left">
-              <h3 className="text-xl font-semibold mb-2">Machine Learning</h3>
-              <p className="text-gray-300">
+
+            {/* CARD 2: Machine Learning */}
+            <div className="rounded bg-black p-6 text-left border border-neutral-800">
+              <h3 className={`text-xl font-semibold mb-2 ${vt323.className}`}>
+                Machine Learning
+              </h3>
+              <p className={`text-gray-300 ${staatliches.className}`}>
                 Leverage advanced AI models to gain insights and drive automation.
               </p>
             </div>
-            {/* CARD 3 */}
-            <div className="rounded bg-gray-800 p-6 text-left">
-              <h3 className="text-xl font-semibold mb-2">Full-Stack Development</h3>
-              <p className="text-gray-300">
+
+            {/* CARD 3: Full-Stack */}
+            <div className="rounded bg-black p-6 text-left border border-neutral-800">
+              <h3 className={`text-xl font-semibold mb-2 ${vt323.className}`}>
+                Full-Stack Development
+              </h3>
+              <p className={`text-gray-300 ${orbitron.className}`}>
                 End-to-end web and mobile solutions using Next.js, React, Node.js, and more.
+              </p>
+            </div>
+
+            {/* CARD 4: World-Class Technology Consulting */}
+            <div className="rounded bg-black p-6 text-left border border-neutral-800">
+              <h3 className={`text-xl font-semibold mb-2 ${orbitron.className}`}>
+                World-Class Technology Consulting
+              </h3>
+              <p className="text-gray-400 max-w-2xl mx-auto mb-10">
+                We bring enterprise-grade expertise from multiple Fortune 50 giants,
+                bridging next-gen solutions with real-world best practices.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* CTA / QUOTE SECTION (OPTIONAL) */}
-      <section className="py-16 px-4 text-center">
+      {/* CTA / QUOTE SECTION */}
+      <section className="py-16 px-4 text-center bg-black">
         <div className="container mx-auto">
-          <h2 className="text-3xl font-bold mb-4">Ready to Innovate?</h2>
+          {/* Audiowide for "Ready to Innovate?" heading */}
+          <h2 className={`text-3xl font-bold mb-4 ${audiowide.className}`}>
+            Ready to Innovate?
+          </h2>
           <p className="text-gray-300 max-w-xl mx-auto mb-8">
-            Let's discuss your project and explore how CopiCat can help transform your business.
+            Let's discuss your project and explore how CopiCat can help transform
+            your business.
           </p>
           <Link
             href="/contact"
-            className="inline-block rounded bg-pink-600 py-3 px-8 text-lg font-semibold text-white hover:bg-pink-700 transition-colors"
+            className="inline-block rounded bg-cyan-600 py-3 px-8 text-lg font-semibold text-white hover:bg-indigo-700 transition-colors"
           >
             Schedule a Consultation
           </Link>
         </div>
       </section>
 
-      {/* FOOTER SECTION */}
-      <footer className="bg-gray-900 py-6">
-        <div className="container mx-auto text-center text-sm text-gray-400">
+      {/* FOOTER */}
+      <footer className="bg-white border-t border-neutral-200 py-4 text-black">
+        <div className="container mx-auto text-center text-sm">
           &copy; {new Date().getFullYear()} CopiCat. All rights reserved.
         </div>
       </footer>
+      <div className="bg-black h-2" />
     </main>
   );
 }
