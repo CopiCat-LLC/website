@@ -180,7 +180,7 @@ export default function Home() {
           </p>
           <Link
             href="/contact"
-            className="inline-block rounded bg-cyan-600 py-3 px-8 text-lg font-semibold text-white hover:bg-indigo-700 transition-colors rock-hover"
+            className="inline-block rounded bg-cyan-600 py-3 px-6 text-lg font-semibold text-white hover:bg-indigo-700 transition-colors rock-hover"
           >
             Schedule a Consultation
           </Link>
