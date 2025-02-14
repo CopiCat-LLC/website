@@ -3,9 +3,15 @@
 import Image from "next/image";
 import Link from "next/link";
 /** 1) Import all three fonts from next/font/google */
-import { Space_Mono, Audiowide, VT323, Staatliches, Orbitron } from "next/font/google";
+import {
+  Space_Mono,
+  Audiowide,
+  VT323,
+  Staatliches,
+  Orbitron,
+} from "next/font/google";
 
-/** 2) Configure Space Mono (global), Audiowide (headings), VT323 (services cards) */
+/** 2) Configure Space Mono (global), plus others for special sections */
 const spaceMono = Space_Mono({
   subsets: ["latin"],
   weight: ["400", "700"],
@@ -39,7 +45,7 @@ const orbitron = Orbitron({
 export default function Home() {
   return (
     <main
-      // 3) Apply Space Mono globally
+      // Apply Space Mono globally
       className={`min-h-screen w-full bg-black text-white ${spaceMono.className}`}
     >
       {/* HEADER with thin black strip on top, then white nav bar */}
@@ -65,9 +71,9 @@ export default function Home() {
               </span>
             </div>
 
-            {/* NAV LINKS */}
+            {/* NAV LINKS: updated "Projects" to link to /projects */}
             <nav className="space-x-6">
-              <Link href="/dashboard" className="hover:text-cyan-500 transition-colors">
+              <Link href="/projects" className="hover:text-cyan-500 transition-colors">
                 Projects
               </Link>
               <Link href="/about" className="hover:text-cyan-500 transition-colors">
@@ -115,7 +121,7 @@ export default function Home() {
             that redefine the boundaries of innovation.
           </p>
 
-          {/* 4) Updated grid to lg:grid-cols-4 for four cards */}
+          {/* Updated grid to lg:grid-cols-4 for four cards */}
           <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {/* CARD 1: Blockchain */}
             <div className="rounded bg-black p-6 text-left border border-neutral-800">
@@ -187,6 +193,8 @@ export default function Home() {
           &copy; {new Date().getFullYear()} CopiCat. All rights reserved.
         </div>
       </footer>
+
+      {/* Thin black bar at bottom */}
       <div className="bg-black h-2" />
     </main>
   );
