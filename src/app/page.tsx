@@ -66,7 +66,7 @@ export default function Home() {
                 className="hidden sm:block rock-hover"
               />
               {/* Use Audiowide for the navbar brand name */}
-              <span className={`${audiowide.className} text-xl font-bold`}>
+              <span className={`${audiowide.className} text-xl font-bold rock-hover`}>
                 CopiCat
               </span>
             </div>
