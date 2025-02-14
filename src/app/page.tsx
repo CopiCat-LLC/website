@@ -55,7 +55,7 @@ export default function Home() {
 
         {/* White nav area with black text */}
         <div className="bg-white text-black border-b border-neutral-200">
-          <div className="container mx-auto flex items-center justify-between px-4 py-0">
+          <div className="container mx-auto flex items-center justify-between px-4 py-1">
             {/* LOGO SECTION */}
             <div className="flex items-center space-x-2">
               <Image
@@ -102,7 +102,7 @@ export default function Home() {
         </p>
         <Link
           href="/contact"
-          className="bg-cyan-600 hover:bg-indigo-600 text-white px-4 py-2 rounded"
+          className="bg-cyan-600 hover:bg-indigo-600 text-white px-4 py-2 rounded rock-hover"
         >
           Get Started
         </Link>
@@ -180,7 +180,7 @@ export default function Home() {
           </p>
           <Link
             href="/contact"
-            className="inline-block rounded bg-cyan-600 py-3 px-8 text-lg font-semibold text-white hover:bg-indigo-700 transition-colors"
+            className="inline-block rounded bg-cyan-600 py-3 px-8 text-lg font-semibold text-white hover:bg-indigo-700 transition-colors rock-hover"
           >
             Schedule a Consultation
           </Link>
