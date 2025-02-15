@@ -71,13 +71,13 @@ export default function Home() {
               </span>
             </div>
 
-            {/* NAV LINKS: updated "Projects" to link to /projects */}
+            {/* NAV LINKS: About -> Projects -> Contact */}
             <nav className="space-x-6">
-              <Link href="/projects" className="hover:text-cyan-500 transition-colors">
-                Projects
-              </Link>
               <Link href="/about" className="hover:text-cyan-500 transition-colors">
                 About
+              </Link>
+              <Link href="/projects" className="hover:text-cyan-500 transition-colors">
+                Projects
               </Link>
               <Link href="/contact" className="hover:text-cyan-500 transition-colors">
                 Contact
@@ -116,7 +116,7 @@ export default function Home() {
             Our Expertise
           </h2>
           <p className="text-gray-400 max-w-2xl mx-auto mb-10">
-            Driven by a distinctly creative edge and backed by experience at multiple Fortune 500 giants. We craft bold, forward-thinking solutions 
+            Driven by a distinctly creative edge and backed by experience at multiple Fortune 500 giants. We craft bold, forward-thinking solutions
             that redefine the boundaries of innovation.
           </p>
 
@@ -124,8 +124,8 @@ export default function Home() {
           <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {/* CARD 1: Blockchain */}
             <div className="rounded bg-black p-6 text-left border border-neutral-800">
-              <h3 className={`text-xl font-semibold mb-2 ${staatliches.className}`}>
-                Blockchain &amp; DApp Development
+              <h3 className={`text-l font-semibold mb-2 ${staatliches.className}`}>
+                Blockchain &amp; Decentralized Applications
               </h3>
               <p className={`text-gray-300 ${vt323.className}`}>
                 Build secure, decentralized applications on popular blockchains.
@@ -133,9 +133,9 @@ export default function Home() {
             </div>
 
             {/* CARD 2: Machine Learning */}
-            <div className="rounded bg-black p-6 text-left border border-neutral-800">
-              <h3 className={`text-xl font-semibold mb-2 ${vt323.className}`}>
-                Machine Learning
+            <div className="rounded bg-black p-8 text-left border border-neutral-800">
+              <h3 className={`text-l font-semibold mb-2 ${vt323.className}`}>
+                Machine Learning & Generative AI
               </h3>
               <p className={`text-gray-300 ${staatliches.className}`}>
                 Leverage advanced AI models to gain insights and drive automation.
@@ -144,7 +144,7 @@ export default function Home() {
 
             {/* CARD 3: Full-Stack */}
             <div className="rounded bg-black p-6 text-left border border-neutral-800">
-              <h3 className={`text-xl font-semibold mb-2 ${vt323.className}`}>
+              <h3 className={`text-l font-semibold mb-2 ${vt323.className}`}>
                 Full-Stack Development
               </h3>
               <p className={`text-gray-300 ${orbitron.className}`}>
@@ -154,7 +154,7 @@ export default function Home() {
 
             {/* CARD 4: World-Class Technology Consulting */}
             <div className="rounded bg-black p-6 text-left border border-neutral-800">
-              <h3 className={`text-xl font-semibold mb-2 ${orbitron.className}`}>
+              <h3 className={`text-l font-semibold mb-2 ${orbitron.className}`}>
                 World-Class Technology Consulting
               </h3>
               <p className="text-gray-400 max-w-2xl mx-auto mb-10">
