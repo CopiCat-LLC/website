@@ -55,7 +55,7 @@ export default function Home() {
 
         {/* White nav area with black text */}
         <div className="bg-white text-black border-b border-neutral-200">
-          <div className="container mx-auto flex items-center justify-between px-4 py-1">
+          <div className="container mx-auto flex items-center justify-between px-4 py-2">
             {/* LOGO SECTION */}
             <div className="flex items-center space-x-2">
               <Image
@@ -63,7 +63,7 @@ export default function Home() {
                 alt="CopiCat Logo"
                 width={40}
                 height={40}
-                className="hidden sm:block rock-hover"
+                className="hidden sm:block spin-hover-infinite inline-block"
               />
               {/* Use Audiowide for the navbar brand name */}
               <span className={`${audiowide.className} text-xl font-bold rock-hover`}>
@@ -102,7 +102,7 @@ export default function Home() {
         </p>
         <Link
           href="/contact"
-          className="bg-cyan-600 hover:bg-indigo-600 text-white px-4 py-2 rounded rock-hover"
+          className="bg-cyan-600 hover:bg-indigo-600 text-white px-4 py-2 rounded shake-hover"
         >
           Get Started
         </Link>
@@ -116,8 +116,7 @@ export default function Home() {
             Our Expertise
           </h2>
           <p className="text-gray-400 max-w-2xl mx-auto mb-10">
-            Backed by experience at multiple Fortune 50 giants and driven 
-            by a distinctly creative edge, we craft bold, forward-thinking solutions 
+            Driven by a distinctly creative edge and backed by experience at multiple Fortune 500 giants. We craft bold, forward-thinking solutions 
             that redefine the boundaries of innovation.
           </p>
 
@@ -180,7 +179,7 @@ export default function Home() {
           </p>
           <Link
             href="/contact"
-            className="inline-block rounded bg-cyan-600 py-3 px-6 text-lg font-semibold text-white hover:bg-indigo-700 transition-colors rock-hover"
+            className="inline-block rounded bg-cyan-600 py-3 px-6 text-lg font-semibold text-white hover:bg-indigo-700 transition-colors shake-hover"
           >
             Schedule a Consultation
           </Link>

@@ -32,3 +32,51 @@ body {
 .rock-hover:hover {
   animation: rock 0.5s ease-in-out;
 }
+
+/* 1) Pulse animation (scales up slightly and returns) */
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+/* Trigger a single pulse on hover (not infinite) */
+.pulse-hover:hover {
+  animation: pulse 0.5s ease-in-out;
+}
+
+/* If you want continuous pulsing while hovered: */
+.pulse-hover-infinite:hover {
+  animation: pulse 0.8s ease-in-out infinite;
+}
+
+/* 2) Shake animation (horizontal shake) */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-6px); }
+  40%, 80% { transform: translateX(6px); }
+}
+
+/* Trigger a quick shake on hover */
+.shake-hover:hover {
+  animation: shake 0.5s ease-in-out;
+}
+
+/* 3) Spin animation (360 rotation) */
+@keyframes spin {
+  0%   { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Single spin on hover */
+.spin-hover:hover {
+  animation: spin 0.8s linear;
+}
+
+/* If you want a continuous spin while hovered: */
+.spin-hover-infinite:hover {
+  animation: spin 1s linear infinite;
+}
