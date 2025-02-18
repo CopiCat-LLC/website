@@ -2,6 +2,19 @@
 
 import React from "react";
 import Image from "next/image";
+import {
+    Space_Mono,
+    Audiowide,
+    VT323,
+    Staatliches,
+    Orbitron,
+  } from "next/font/google";
+
+  const audiowide = Audiowide({
+    subsets: ["latin"],
+    weight: "400", // Audiowide typically only has one weight
+    display: "swap",
+  });
 
 export default function ProjectsPage() {
   return (
@@ -9,7 +22,8 @@ export default function ProjectsPage() {
       
       {/* HERO / HEADER SECTION */}
       <section className="container mx-auto px-4 pt-16 pb-12 text-center">
-        <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight mb-4">
+        <h1 className={`text-4xl sm:text-5xl font-extrabold tracking-tight mb-4 ${audiowide.className}`}>
+            
         Where Innovation Meets Reality
         </h1>
         <p className="text-gray-300 max-w-2xl mx-auto text-lg">
