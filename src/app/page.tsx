@@ -10,6 +10,7 @@ import {
   Orbitron,
 } from "next/font/google";
 
+// Same font setup as other pages
 const spaceMono = Space_Mono({
   subsets: ["latin"],
   weight: ["400", "700"],
@@ -45,54 +46,6 @@ export default function Home() {
     <main
       className={`min-h-screen w-full bg-black text-white ${spaceMono.className}`}
     >
-      {/* HEADER */}
-      <header className="shadow-sm">
-        {/* Thin BLACK bar at the top */}
-        <div className="bg-black h-2" />
-
-        {/* White nav area */}
-        <div className="bg-white text-black border-b border-neutral-200">
-          <div className="container mx-auto flex items-center justify-between px-4 py-0">
-            {/* LOGO SECTION */}
-            <div className="flex items-center space-x-2">
-              <Image
-                src="/images/copicat_t21.png"
-                alt="CopiCat Logo"
-                width={40}
-                height={40}
-                className="hidden sm:block spin-hover-infinite inline-block"
-              />
-              <span
-                className={`${audiowide.className} text-xl font-bold rock-hover`}
-              >
-                CopiCat
-              </span>
-            </div>
-            {/* NAV LINKS */}
-            <nav className="space-x-6">
-              <Link
-                href="/about"
-                className="hover:text-cyan-500 transition-colors"
-              >
-                About
-              </Link>
-              <Link
-                href="/projects"
-                className="hover:text-cyan-500 transition-colors"
-              >
-                Projects
-              </Link>
-              <Link
-                href="/contact"
-                className="hover:text-cyan-500 transition-colors"
-              >
-                Contact
-              </Link>
-            </nav>
-          </div>
-        </div>
-      </header>
-
       {/* HERO SECTION */}
       <section className="flex flex-col items-center justify-center text-center px-4 pt-20 pb-16">
         <h1 className={`text-5xl font-bold mb-4 ${audiowide.className}`}>
@@ -129,8 +82,10 @@ export default function Home() {
           <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {/* CARD 1: Blockchain */}
             <div className="rounded bg-black p-6 text-center border border-neutral-800">
-              <h3 className={`text-lg font-semibold mb-2 ${staatliches.className}`}>
-                Blockchain <br></br> &amp; <br></br> Decentralized Applications
+              <h3
+                className={`text-lg font-semibold mb-2 ${staatliches.className}`}
+              >
+                Blockchain <br /> &amp; <br /> Decentralized Applications
               </h3>
               <p className={`text-gray-300 ${vt323.className}`}>
                 Build secure, decentralized applications on popular blockchains.
@@ -139,25 +94,30 @@ export default function Home() {
 
             {/* CARD 2: Machine Learning */}
             <div className="rounded bg-black p-6 text-center border border-neutral-800">
-              <h3 className={`text-lg font-semibold mb-2 ${staatliches.className}`}>
-                Machine Learning <br></br> &amp; <br></br> Generative AI
+              <h3
+                className={`text-lg font-semibold mb-2 ${staatliches.className}`}
+              >
+                Machine Learning <br /> &amp; <br /> Generative AI
               </h3>
               <p className={`text-gray-300 ${vt323.className}`}>
-                Leverage advanced AI models to gain insights and drive automation.
+                Leverage advanced AI models to gain insights and drive
+                automation.
               </p>
             </div>
 
-            {/* CARD 3: Full-Stack Development & Production (UPDATED) */}
+            {/* CARD 3: Full-Stack Dev & Production */}
             <div className="rounded bg-black p-6 text-center border border-neutral-800">
-              <h3 className={`text-lg font-semibold mb-2 ${staatliches.className}`}>
-                Full-Stack Development <br></br> &amp; <br></br> Production
+              <h3
+                className={`text-lg font-semibold mb-2 ${staatliches.className}`}
+              >
+                Full-Stack Development <br /> &amp; <br /> Production
               </h3>
               <p className={`text-gray-300 ${vt323.className} mb-2`}>
                 From concept to containerization, ensuring robust performance
                 and reliability:
               </p>
               <ul className="list-disc list-inside text-gray-300 mb-3 text-base">
-          
+                {/* Insert bullet points here if needed */}
               </ul>
               <p className={`text-gray-300 ${vt323.className}`}>
                 Scale applications seamlessly with modern DevOps practices.
@@ -166,7 +126,9 @@ export default function Home() {
 
             {/* CARD 4: Technology Consulting */}
             <div className="rounded bg-black p-6 text-center border border-neutral-800">
-              <h3 className={`text-lg font-semibold mb-2 ${staatliches.className}`}>
+              <h3
+                className={`text-lg font-semibold mb-2 ${staatliches.className}`}
+              >
                 World-Class Technology Consulting
               </h3>
               <p className={`text-gray-300 ${vt323.className}`}>
@@ -197,14 +159,6 @@ export default function Home() {
           </Link>
         </div>
       </section>
-
-      {/* FOOTER */}
-      <footer className="bg-white border-t border-neutral-200 py-4 text-black">
-        <div className="container mx-auto text-center text-sm">
-          &copy; 2023 CopiCat. All rights reserved.
-        </div>
-      </footer>
-      <div className="bg-black h-2" />
     </main>
   );
 }
