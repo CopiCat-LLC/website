@@ -36,12 +36,21 @@ export default function RootLayout({
                   CopiCat
                 </span>
               </div>
-              {/* NAV LINKS */}
+
+              {/* NAV LINKS (with cyan hover) */}
               <nav className="space-x-6">
-                <Link href="/">Home</Link>
-                <Link href="/about">About</Link>
-                <Link href="/projects">Projects</Link>
-                <Link href="/contact">Contact</Link>
+                <Link href="/" className="hover:text-cyan-500 transition-colors">
+                  Home
+                </Link>
+                <Link href="/about" className="hover:text-cyan-500 transition-colors">
+                  About
+                </Link>
+                <Link href="/projects" className="hover:text-cyan-500 transition-colors">
+                  Projects
+                </Link>
+                <Link href="/contact" className="hover:text-cyan-500 transition-colors">
+                  Contact
+                </Link>
               </nav>
             </div>
           </div>
