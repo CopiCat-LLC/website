@@ -204,13 +204,18 @@ export default function ProjectsPage() {
 
           {/* 6) Placeholder Card */}
           <div className="group rounded-lg overflow-hidden border border-neutral-800 bg-neutral-900 transition transform hover:scale-[1.02] hover:shadow-xl p-6">
-            <h2 className="text-2xl font-bold mb-2">[Upcoming Project]</h2>
+            <h2 className="text-2xl font-bold mb-2">Red Pepe Telegram Bot</h2>
             <p className="text-gray-200 mb-3">
-              A sneak peek at our next cutting-edge initiative, blending
-              seamless user experience with decentralized technology. Stay
-              tuned for more details!
+            A versatile Telegram-based trading and community engagement bot, purpose-built for Avalanche projects, from emerging tokens to established ecosystems.
+            Empowering projects to seamlessly buy, sell, and reward users in native tokens, the bot offers robust features like LFJ.gg-powered token purchases and sales, effortless community tipping, and the unique ability to “rain” active members with token rewards.
+            Key Features:
+            •	LFJ.gg Integration - Buy and sell tokens directly from Telegram using $AVAX.
+	          •	Community Tipping - Instantly reward users with project-native tokens.
+	          •	Rain Command - Distribute tokens to active community members in a single transaction.
+	          •	NFT Minting - First-of-its-kind feature allowing NFT minting directly within Telegram.
+	          •	Expandable Functionality - Regular updates ensure compatibility with evolving Avalanche projects.
             </p>
-            <p className="text-gray-400 text-sm">DANNY BOY!!!!</p>
+            <p className="text-gray-400 text-sm">The Red Pepe Telegram Bot redefines community engagement and decentralized trading, bringing seamless functionality to Avalanche-powered ecosystems.</p>
           </div>
         </div>
       </section>
