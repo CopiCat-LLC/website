@@ -1,15 +1,9 @@
+// src/app/about/page.tsx
 "use client";
 
 import Image from "next/image";
-import {
-  Space_Mono,
-  Audiowide,
-  VT323,
-  Staatliches,
-  Orbitron,
-} from "next/font/google";
+import { Space_Mono, Audiowide } from "next/font/google";
 
-// Same font setup as other pages
 const spaceMono = Space_Mono({
   subsets: ["latin"],
   weight: ["400", "700"],
@@ -17,24 +11,6 @@ const spaceMono = Space_Mono({
 });
 
 const audiowide = Audiowide({
-  subsets: ["latin"],
-  weight: "400",
-  display: "swap",
-});
-
-const vt323 = VT323({
-  subsets: ["latin"],
-  weight: "400",
-  display: "swap",
-});
-
-const staatliches = Staatliches({
-  subsets: ["latin"],
-  weight: "400",
-  display: "swap",
-});
-
-const orbitron = Orbitron({
   subsets: ["latin"],
   weight: "400",
   display: "swap",
@@ -86,7 +62,7 @@ export default function AboutPage() {
               From decentralized finance to immersive experiences, CopiCat
               stands at the forefront of technology, championing innovation
               and offering a unique perspective shaped by hands-on experience
-              in Fortune 500 and startup environments alike.
+              in Fortune 500 and startup environments alike.
             </p>
             <p className="text-gray-300">
               Founded on principles of curiosity, collaboration, and

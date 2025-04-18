@@ -1,16 +1,9 @@
+// src/app/contact/page.tsx
 "use client";
 
-import React from "react";
 import Image from "next/image";
-import {
-  Space_Mono,
-  Audiowide,
-  VT323,
-  Staatliches,
-  Orbitron,
-} from "next/font/google";
+import { Space_Mono, Audiowide } from "next/font/google";
 
-// Same font setup as other pages
 const spaceMono = Space_Mono({
   subsets: ["latin"],
   weight: ["400", "700"],
@@ -18,24 +11,6 @@ const spaceMono = Space_Mono({
 });
 
 const audiowide = Audiowide({
-  subsets: ["latin"],
-  weight: "400",
-  display: "swap",
-});
-
-const vt323 = VT323({
-  subsets: ["latin"],
-  weight: "400",
-  display: "swap",
-});
-
-const staatliches = Staatliches({
-  subsets: ["latin"],
-  weight: "400",
-  display: "swap",
-});
-
-const orbitron = Orbitron({
   subsets: ["latin"],
   weight: "400",
   display: "swap",
@@ -79,8 +54,6 @@ export default function ContactPage() {
             </p>
             <p className="text-gray-300 mb-3">
               <strong>Phone:</strong> <em>(650) 643-9682</em>
-            </p>
-            <p className="text-gray-300 mb-3">
             </p>
             <p className="text-gray-400 text-sm">
               Feel free to email us with any inquiries regarding blockchain, AI,
@@ -135,7 +108,7 @@ export default function ContactPage() {
                   rows={4}
                   className="w-full px-3 py-2 rounded bg-black border border-neutral-700 text-white focus:outline-none focus:border-cyan-500"
                   placeholder="How can we help?"
-                ></textarea>
+                />
               </div>
               <button
                 type="submit"
@@ -151,7 +124,7 @@ export default function ContactPage() {
       {/* IMAGE SECTION AT THE BOTTOM */}
       <section className="py-16 flex justify-center">
         <Image
-          src="/images/copicat_t14.png" // <-- Replace with your actual image file
+          src="/images/copicat_t14.png"
           alt="Contact Page Illustration"
           width={600}
           height={400}

@@ -3,39 +3,12 @@
 import React from "react";
 import Image from "next/image";
 import {
-  Space_Mono,
-  Audiowide,
-  VT323,
-  Staatliches,
-  Orbitron,
+  Audiowide
 } from "next/font/google";
 
 // Same font setup as other pages
-const spaceMono = Space_Mono({
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  display: "swap",
-});
 
 const audiowide = Audiowide({
-  subsets: ["latin"],
-  weight: "400",
-  display: "swap",
-});
-
-const vt323 = VT323({
-  subsets: ["latin"],
-  weight: "400",
-  display: "swap",
-});
-
-const staatliches = Staatliches({
-  subsets: ["latin"],
-  weight: "400",
-  display: "swap",
-});
-
-const orbitron = Orbitron({
   subsets: ["latin"],
   weight: "400",
   display: "swap",
@@ -55,7 +28,9 @@ export default function ProjectsPage() {
     >
       {/* HERO SECTION */}
       <section className="container mx-auto px-4 pt-16 pb-12 text-center">
-        <h1 className={`text-4xl sm:text-5xl font-extrabold tracking-tight mb-4 ${audiowide.className}`}>
+        <h1
+          className={`text-4xl sm:text-5xl font-extrabold tracking-tight mb-4 ${audiowide.className}`}
+        >
           Where Innovation Meets Reality
         </h1>
         <p className="text-gray-300 max-w-2xl mx-auto text-lg">
@@ -67,23 +42,49 @@ export default function ProjectsPage() {
       {/* PROJECT CARDS SECTION */}
       <section className="container mx-auto px-4 pb-16">
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
-          {/* 1) Model Trace (Coming Soon) */}
+          {/* 1) Model Trace (Proof‑of‑Concept) */}
           <div className="group rounded-lg overflow-hidden border border-neutral-800 bg-neutral-900 transition transform hover:scale-[1.02] hover:shadow-xl p-6">
-            <h2 className="text-2xl font-bold mb-2">Model Trace (Coming Soon)</h2>
+            <h2 className="text-2xl font-bold mb-2">
+              Model Trace (Proof‑of‑Concept)
+            </h2>
             <p className="text-gray-200 mb-3">
-              Our next-generation initiative for end-to-end AI model
-              visibility, exploring advanced blockchain synergies to track
-              model creation, training, and usage.
+              Our on‑chain registry POC, deployed on Avalanche’s Fuji testnet,
+              immutably records every step of your ML workflow—from data
+              fingerprinting through model versioning to inference logs.
             </p>
-            <p className="text-gray-400 text-sm">
-              Designed to offer unique transparency in AI-driven solutions,
-              Model Trace will combine real-time data logging with
-              cryptographic safeguards, ensuring trust remains at the heart of
-              innovation.
+            <ul className="list-disc list-inside text-gray-300 mb-4 space-y-1">
+              <li>
+                <strong>Dataset Fingerprints</strong>: SHA‑256 hashes of
+                training sets stored on‑chain.
+              </li>
+              <li>
+                <strong>Version Control</strong>: Auto‑incremented model
+                versions with IPFS pointers.
+              </li>
+              <li>
+                <strong>Inference Audit</strong>: Timestamped invocation
+                records for every prediction.
+              </li>
+              <li>
+                <strong>Cryptographic Guarantees</strong>: All entries signed
+                by the deployer’s key.
+              </li>
+            </ul>
+            <p className="text-gray-400 text-sm mb-4">
+              Next up: full on‑chain governance proposals for model updates,
+              and automated drift‑detection oracles.
             </p>
+            <a
+              href="https://github.com/Cryptolyfe/Model_Trace"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block mt-2 px-4 py-2 text-sm font-semibold text-white bg-cyan-600 hover:bg-cyan-500 rounded transition-colors"
+            >
+              View GitHub Repo
+            </a>
           </div>
 
-          {/* 2) Recovr Protocol (Coming Soon) */}
+          {/* 2) Rcvr Protocol (Coming Soon) */}
           <div className="group rounded-lg overflow-hidden border border-neutral-800 bg-neutral-900 transition transform hover:scale-[1.02] hover:shadow-xl p-6">
             <h2 className="text-2xl font-bold mb-2">
               Recovr Protocol (Coming Soon)
@@ -94,8 +95,8 @@ export default function ProjectsPage() {
               seamlessly recover them into a single wallet.
             </p>
             <p className="text-gray-200 mb-3">
-              By integrating bridging solutions and cross-chain indexing, users can reclaim
-              stranded liquidity, track down overlooked balances, and unify
+              By integrating bridging solutions and cross-chain indexing, users can
+              reclaim stranded liquidity, track down overlooked balances, and unify
               their holdings under advanced security safeguards.
             </p>
             <p className="text-gray-400 text-sm">
@@ -184,10 +185,10 @@ export default function ProjectsPage() {
             <ul className="list-disc list-inside text-gray-300 mb-3 space-y-1">
               <li>
                 <strong>Audio &amp; MIDI Sync</strong> – Stage lighting and
-                effects react to the beat of a live DJ in a virtual night club enviornment!
+                effects react to the beat of a live DJ in a virtual night club environment!
               </li>
               <li>
-                <strong>Monetiize Video Steaming</strong> – Stream through the most popular 
+                <strong>Monetize Video Streaming</strong> – Stream through the most popular 
                 platforms and earn $$$!
               </li>
               <li>
@@ -214,21 +215,39 @@ export default function ProjectsPage() {
             </a>
           </div>
 
-          {/* Red Pepe Telegram Bot */}
+          {/* 6) Red Pepe Telegram Bot */}
           <div className="group rounded-lg overflow-hidden border border-neutral-800 bg-neutral-900 transition transform hover:scale-[1.02] hover:shadow-xl p-6">
             <h2 className="text-2xl font-bold mb-2">Red Pepe Telegram Bot</h2>
             <p className="text-gray-200 mb-3">
-              A versatile Telegram-based trading and community engagement bot, purpose-built for Avalanche projects, from emerging tokens to established ecosystems.
+              A versatile Telegram-based trading and community engagement bot,
+              purpose-built for Avalanche projects, from emerging tokens to established ecosystems.
             </p>
             <ul className="text-gray-200 mb-3 space-y-1">
-              <li>• <strong>LFJ.gg Integration</strong> – Buy and sell tokens directly from Telegram using $AVAX.</li>
-              <li>• <strong>Community Tipping</strong> – Instantly reward users with project-native tokens.</li>
-              <li>• <strong>Rain Command</strong> – Distribute tokens to active community members in a single transaction.</li>
-              <li>• <strong>NFT Minting</strong> – First-of-its-kind feature allowing NFT minting directly within Telegram.</li>
-              <li>• <strong>Expandable</strong> – Regular updates ensure compatibility with evolving Avalanche projects.</li>
+              <li>
+                • <strong>LFJ.gg Integration</strong> – Buy and sell tokens
+                directly from Telegram using $AVAX.
+              </li>
+              <li>
+                • <strong>Community Tipping</strong> – Instantly reward users
+                with project-native tokens.
+              </li>
+              <li>
+                • <strong>Rain Command</strong> – Distribute tokens to active
+                community members in a single transaction.
+              </li>
+              <li>
+                • <strong>NFT Minting</strong> – First-of-its-kind feature
+                allowing NFT minting directly within Telegram.
+              </li>
+              <li>
+                • <strong>Expandable</strong> – Regular updates ensure compatibility
+                with evolving Avalanche projects.
+              </li>
             </ul>
             <p className="text-gray-400 text-sm mb-4">
-              The Red Pepe Telegram Bot redefines community engagement and decentralized trading, bringing seamless functionality to Avalanche-powered ecosystems.
+              The Red Pepe Telegram Bot redefines community engagement and
+              decentralized trading, bringing seamless functionality to
+              Avalanche-powered ecosystems.
             </p>
             <a
               href="https://github.com/0xODanny/Red_Pepe_TG_Bot.git"
