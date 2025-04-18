@@ -69,7 +69,7 @@ export default function ProjectsPage() {
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
           {/* 1) Model Trace (Coming Soon) */}
           <div className="group rounded-lg overflow-hidden border border-neutral-800 bg-neutral-900 transition transform hover:scale-[1.02] hover:shadow-xl p-6">
-            <h2 className="text-2xl font-bold mb-2">Model Trace (Coming-Soon)</h2>
+            <h2 className="text-2xl font-bold mb-2">Model Trace (Coming Soon)</h2>
             <p className="text-gray-200 mb-3">
               Our next-generation initiative for end-to-end AI model
               visibility, exploring advanced blockchain synergies to track
@@ -149,7 +149,7 @@ export default function ProjectsPage() {
 
           {/* 4) Charity Chain Card */}
           <div className="group rounded-lg overflow-hidden border border-neutral-800 bg-neutral-900 transition transform hover:scale-[1.02] hover:shadow-xl p-6">
-            <h2 className="text-2xl font-bold mb-2">Charity-Chain</h2>
+            <h2 className="text-2xl font-bold mb-2">Charity-Chain (Coming Soon)</h2>
             <p className="text-gray-200 mb-3">
               A blockchain-based donation platform designed to bring full
               transparency and accountability to charitable giving.
@@ -184,11 +184,15 @@ export default function ProjectsPage() {
             <ul className="list-disc list-inside text-gray-300 mb-3 space-y-1">
               <li>
                 <strong>Audio &amp; MIDI Sync</strong> – Stage lighting and
-                effects react to the beat
+                effects react to the beat of a live DJ in a virtual night club enviornment!
+              </li>
+              <li>
+                <strong>Monetiize Video Steaming</strong> – Stream through the most popular 
+                platforms and earn $$$!
               </li>
               <li>
                 <strong>Customizable Avatars</strong> – Fans can personalize
-                their presence
+                their presence.
               </li>
               <li>
                 <strong>Live Social Engagement</strong> – Chat, voice, and
@@ -200,6 +204,14 @@ export default function ProjectsPage() {
               uniting artists and audiences globally in an electrifying
               virtual world.
             </p>
+            <a
+              href="https://github.com/Cryptolyfe/KRBYLAND"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block mt-2 px-4 py-2 text-sm font-semibold text-white bg-cyan-600 hover:bg-cyan-500 rounded transition-colors"
+            >
+              View GitHub Repo
+            </a>
           </div>
 
           {/* Red Pepe Telegram Bot */}

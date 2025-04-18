@@ -83,7 +83,7 @@ export default function AboutPage() {
               future of global digital transformation.
             </p>
             <p className="text-gray-200 mb-4">
-              From decentralized finance to immersive metaverses, CopiCat
+              From decentralized finance to immersive experiences, CopiCat
               stands at the forefront of technology, championing innovation
               and offering a unique perspective shaped by hands-on experience
               in Fortune 500 and startup environments alike.

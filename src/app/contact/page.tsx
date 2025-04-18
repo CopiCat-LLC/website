@@ -75,13 +75,12 @@ export default function ContactPage() {
               Contact Information
             </h2>
             <p className="text-gray-300 mb-3">
-              <strong>Email:</strong> <em>placeholder@example.com</em>
+              <strong>Email:</strong> <em>info@copicat.xyz</em>
             </p>
             <p className="text-gray-300 mb-3">
-              <strong>Phone:</strong> <em>(XXX) XXX-XXXX</em>
+              <strong>Phone:</strong> <em>(650) 643-9682</em>
             </p>
             <p className="text-gray-300 mb-3">
-              <strong>Address:</strong> <em>123 CopiCat Ave, Metaverse City</em>
             </p>
             <p className="text-gray-400 text-sm">
               Feel free to email us with any inquiries regarding blockchain, AI,
