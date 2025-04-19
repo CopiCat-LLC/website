@@ -69,7 +69,7 @@ export default function Home() {
 
           <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {/* CARD 1 */}
-            <div className="rounded bg-black p-6 text-center border border-neutral-800">
+            <div className="rounded-lg overflow-hidden shadow-lg bg-black p-6 text-center border border-neutral-800">
               <h3
                 className={`text-lg font-semibold mb-2 ${staatliches.className}`}
               >
@@ -81,7 +81,7 @@ export default function Home() {
             </div>
 
             {/* CARD 2 */}
-            <div className="rounded bg-black p-6 text-center border border-neutral-800">
+            <div className="rounded-lg overflow-hidden shadow-lg bg-black p-6 text-center border border-neutral-800">
               <h3
                 className={`text-lg font-semibold mb-2 ${staatliches.className}`}
               >
@@ -94,7 +94,7 @@ export default function Home() {
             </div>
 
             {/* CARD 3 */}
-            <div className="rounded bg-black p-6 text-center border border-neutral-800">
+            <div className="rounded-lg overflow-hidden shadow-lg bg-black p-6 text-center border border-neutral-800">
               <h3
                 className={`text-lg font-semibold mb-2 ${staatliches.className}`}
               >
@@ -113,7 +113,7 @@ export default function Home() {
             </div>
 
             {/* CARD 4 */}
-            <div className="rounded bg-black p-6 text-center border border-neutral-800">
+            <div className="rounded-lg overflow-hidden shadow-lg bg-black p-6 text-center border border-neutral-800">
               <h3
                 className={`text-lg font-semibold mb-2 ${staatliches.className}`}
               >
