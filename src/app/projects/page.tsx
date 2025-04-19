@@ -48,9 +48,9 @@ export default function ProjectsPage() {
               Model Trace (Proof‑of‑Concept)
             </h2>
             <p className="text-gray-200 mb-3">
-              Our on‑chain registry POC, deployed on Avalanche’s Fuji testnet,
-              immutably records every step of your ML workflow—from data
-              fingerprinting through model versioning to inference logs.
+              Our on‑chain registry POC, immutably records every step of 
+              your ML workflow—from data fingerprinting through model 
+              versioning to inference logs.
             </p>
             <ul className="list-disc list-inside text-gray-300 mb-4 space-y-1">
               <li>
