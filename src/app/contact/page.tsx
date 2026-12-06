@@ -50,10 +50,10 @@ export default function ContactPage() {
               Contact Information
             </h2>
             <p className="text-gray-300 mb-3">
-              <strong>Email:</strong> <em>info@copicat.xyz</em>
+              <strong>Email:</strong> <em>copicat@copicat.tech</em>
             </p>
             <p className="text-gray-300 mb-3">
-              <strong>Phone:</strong> <em>(650) 643-9682</em>
+              <strong>Phone:</strong> <em>(650) 218-5769</em>
             </p>
             <p className="text-gray-400 text-sm">
               Feel free to email us with any inquiries regarding blockchain, AI,
